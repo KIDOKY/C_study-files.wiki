@@ -1,1 +1,1 @@
-Welcome to the C.Lan wiki!
+C_study 파일입니다.
